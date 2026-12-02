@@ -1,0 +1,12 @@
+{
+  "name": "moodle-marketplace-release",
+  "version": "1.0.0",
+  "description": "Prepares any Moodle plugin for submission to the Moodle Marketplace: checks it against the official guidelines, builds a clean release ZIP from Git and drafts the plugin page texts and form values.",
+  "author": {
+    "name": "Thorleif Harder"
+  },
+  "homepage": "https://github.com/harderth/moodle-marketplace-skill",
+  "repository": "https://github.com/harderth/moodle-marketplace-skill",
+  "license": "GPL-3.0-or-later",
+  "keywords": ["moodle", "moodle-plugin", "marketplace", "release", "skill"]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "moodle-marketplace-skill",
+  "owner": {
+    "name": "Thorleif Harder"
+  },
+  "metadata": {
+    "description": "Claude Code skill for publishing Moodle plugins on the Moodle Marketplace."
+  },
+  "plugins": [
+    {
+      "name": "moodle-marketplace-release",
+      "source": "./",
+      "description": "Checks a Moodle plugin against the Marketplace submission guidelines, builds a clean release ZIP and drafts the plugin page texts.",
+      "version": "1.0.0",
+      "category": "development"
+    }
+  ]
+}

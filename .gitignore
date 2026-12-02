@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Local Claude Code settings (may contain personal permissions or tokens)
+.claude/settings.local.json
+
+# Secrets
+.env
+
+# Release ZIPs built while testing the skill
+*.zip
+
+# Internal planning documents, kept locally
+docs/

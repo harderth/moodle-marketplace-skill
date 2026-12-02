@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 192" width="432" height="192" role="img" aria-labelledby="title desc">
+  <title id="title">moodle-marketplace-release</title>
+  <desc id="desc">A stack of plugin blocks, an arrow, and a plugin directory grid in which one block has found its place.</desc>
+  <g fill="#F98012">
+    <rect x="28" y="34" width="68" height="36" rx="8"/>
+    <rect x="28" y="78" width="68" height="36" rx="8" opacity=".7"/>
+    <rect x="28" y="122" width="68" height="36" rx="8" opacity=".45"/>
+  </g>
+  <g fill="none" stroke="#888780" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M132 96H232"/>
+    <path d="M212 74L238 96L212 118"/>
+  </g>
+  <rect x="276" y="32" width="128" height="128" rx="20" fill="none" stroke="#F98012" stroke-width="10"/>
+  <g fill="#F98012">
+    <rect x="296" y="52" width="38" height="38" rx="6" opacity=".45"/>
+    <rect x="346" y="52" width="38" height="38" rx="6" opacity=".45"/>
+    <rect x="296" y="102" width="38" height="38" rx="6" opacity=".45"/>
+    <rect x="346" y="102" width="38" height="38" rx="6"/>
+  </g>
+</svg>

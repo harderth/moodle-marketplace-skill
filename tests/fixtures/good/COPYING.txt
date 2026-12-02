@@ -1,0 +1,2 @@
+GNU GENERAL PUBLIC LICENSE, Version 3 or later.
+This is a test fixture. A real plugin ships the full licence text here.
